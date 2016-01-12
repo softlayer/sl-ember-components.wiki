@@ -1,5 +1,9 @@
 # Description of pages in this Wiki
 
+## Built-in Icon Support
+
+The [Built-in Icon Support](https://github.com/softlayer/sl-ember-components/wiki/Built-in-Icon-Support) page...
+
 ## Vision Statement
 
 The [Vision Statement](https://github.com/softlayer/sl-ember-components/wiki/Vision-Statement) page is our Vision Statement.
