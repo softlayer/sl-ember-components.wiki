@@ -1,4 +1,4 @@
-This list of objectives outlines the plan we have for aligning with our [Vision Statement](VISION-STATEMENT.md).
+This list of objectives outlines the plan we have for aligning with our [Vision Statement](https://github.com/softlayer/sl-ember-components/wiki/Vision-Statement).
 
 **Previous releases**
 
