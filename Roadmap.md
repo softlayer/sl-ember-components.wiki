@@ -18,7 +18,7 @@ This list of objectives outlines the plan we have for aligning with our [Vision 
 - [ ] Support theming and styling of the components
 - [ ] Support easy replacement of Glyphicons usage
 - [ ] Align all components with the correct usage of the Twitter Bootstrap structure
-- [ ] Provide a way for individual components to throw errors that are able to be recognized by methods inside of a consuming application's `Ember.onerror()` function
+- [x] Provide a way for individual components to throw errors that are able to be recognized by methods inside of a consuming application's `Ember.onerror()` function
 
 
 [v0.12.0 Milestone](https://github.com/softlayer/sl-ember-components/milestones/v0.12.0%20(Ember%20and%20Ember%20CLI%20upgrade))
