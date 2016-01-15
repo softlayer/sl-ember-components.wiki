@@ -34,6 +34,7 @@ This list of objectives outlines the plan we have for aligning with our [Vision 
 - [ ] Improvements to overall user experience, including, but not limited to, ARIA support
 - [ ] Remove dependency on jQuery plugins and other libraries other than Twitter Bootstrap
 - [ ] Improve events triggered by components and use event system
+- [ ] Support translations of any text content currently contained within the library
 
 
 [v1.0.0 Milestone](https://github.com/softlayer/sl-ember-components/milestones/v1.0.0%20(Documentation%20and%20Demo%20App))
