@@ -1,0 +1,1 @@
+Team communication is purveyed by [Slack](https://slack.com/). It's open to the public and sign ups are administrated here, [link](https://sl-ember-components-signup.herokuapp.com/). If you request a special integration or channel please contact a repo admin. Please follow these communication guidelines [link](http://ben.balter.com/2014/11/06/rules-of-communicating-at-github/).
