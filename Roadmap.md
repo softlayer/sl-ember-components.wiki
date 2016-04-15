@@ -23,7 +23,7 @@ This list of objectives outlines the plan we have for aligning with our [Vision 
 
 [v0.12.0 Milestone](https://github.com/softlayer/sl-ember-components/milestones/v0.12.0%20(Ember%20and%20Ember%20CLI%20upgrade))
 
-- [ ] Upgrade to, and support, latest released versions of Ember and Ember CLI
+- [x] Upgrade to, and support, latest released versions of Ember and Ember CLI
 
 
 [v0.13.0 Milestone](https://github.com/softlayer/sl-ember-components/milestones/v0.13.0%20(Final%20push%20for%20a%201.0.0%20release))
